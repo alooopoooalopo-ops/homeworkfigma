@@ -1,1 +1,10 @@
-{}
+{
+  "description": "يساعد المستخدمين على تحديد مواصفات مواقعهم ومشاركة متطلباتهم لبدء التخطيط لتجربة ويب تناسب احتياجاتهم.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
