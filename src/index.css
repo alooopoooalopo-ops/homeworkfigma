@@ -1,10 +1,34 @@
-@import 'tailwindcss';
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap');
+@import 'tailwindcss' important;
+
+@theme {
+  --font-sans: 'IBM Plex Sans Arabic', Tahoma, sans-serif;
+  --color-ink: #182e25;
+  --color-muted: #475952;
+  --color-brand: #214b39;
+  --color-paper: #f7f8f2;
+  --color-line: #dce4d9;
+  --color-lime: #e3edc0;
+}
 
 @layer base {
   html {
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
+
+  body {
+    font-family: var(--font-sans);
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 0;
+  }
+
+  a { color: inherit; text-decoration: none; }
+  :where(h1, h2, h3, p, ul, ol) { margin: 0; }
+  button { cursor: pointer; }
 
   :where(a, button, input, select, textarea, summary, [role='button'], [role='tab']):focus-visible {
     outline: 2px solid currentColor;
